@@ -1,0 +1,35 @@
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dm-sans.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'DM Sans', sans-serif;
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+:where(button, input, textarea, select, option, optgroup, code, pre, kbd, samp) {
+  font-family: var(--font-body);
+}
+
+:where(h1, h2, h3, h4, h5, h6) {
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+:where(p, textarea) {
+  line-height: 1.5;
+}
+
+:where(table, .data-table, .kpi-card, .price, .pdp-price, .qv-price,
+       .line-amount, .saved-prices, .bag-summary, .summary-row, .pay,
+       input[type="number"], time) {
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: normal;
+}
